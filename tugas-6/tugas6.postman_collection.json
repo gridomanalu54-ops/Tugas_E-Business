@@ -1,0 +1,48 @@
+{
+	"info": {
+		"_postman_id": "33f1a178-a800-40a9-891c-bbc4178c0711",
+		"name": "tugas6",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49725129",
+		"_collection_link": "https://gridomanalu54-6005557.postman.co/workspace/Grido-Manalu's-Workspace~7c226b88-b8ba-483a-8553-5395ebbbd576/collection/49725129-33f1a178-a800-40a9-891c-bbc4178c0711?action=share&source=collection_link&creator=49725129"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Laptop\",\r\n  \"price\": 15000\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/items",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"items"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
